@@ -12,5 +12,5 @@
   <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" />
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=F5C518&background=0D1117&center=true&vCenter=true&width=600&height=70&lines=I+AM+BATMAN+%F0%9F%A6%87;GOTHAM+CITY+DEVELOPER;CODING+IN+THE+SHADOWS" alt="Batman Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=F5C518&background=0D1117&center=true&vCenter=true&width=600&height=70&lines=HTML+%F0%9F%A6%87;GOTHAM+CITY+DEVELOPER;CODING+IN+THE+SHADOWS" alt="Batman Typing SVG" />
 </p>
